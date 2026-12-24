@@ -387,28 +387,54 @@ GROWTH
 
 # 📊 GITHUB ANALYTICS
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&duration=2500&pause=700&color=FF014F&center=true&vCenter=true&width=750&lines=MY+GITHUB+IN+NUMBERS;CODE.+CONTRIBUTIONS.+CONSISTENCY.;TRACKING+MY+DEVELOPMENT+JOURNEY" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:ff014f,100:050505&height=3&section=header" width="90%" alt=""/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&duration=2500&pause=700&color=FF014F&center=true&vCenter=true&width=750&lines=MY+GITHUB+IN+NUMBERS;CODE.+CONTRIBUTIONS.+CONSISTENCY.;TRACKING+MY+DEVELOPMENT+JOURNEY" alt="GitHub Analytics"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/●-LIVE%20DATA-ff014f?style=for-the-badge" alt="Live data"/> <img src="https://img.shields.io/badge/PROFILE-Masfiqul01-0a0a0a?style=for-the-badge&logo=github&logoColor=ff014f" alt="GitHub profile Masfiqul01"/> <img src="https://img.shields.io/badge/UPDATED-AUTOMATICALLY-2a000d?style=for-the-badge&logo=githubactions&logoColor=ff014f" alt="Updated automatically"/>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Masfiqul01&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0a0a&title_color=ff014f&text_color=ffffff&icon_color=ff014f&border_radius=15" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masfiqul01&layout=compact&langs_count=8&hide_border=true&bg_color=0a0a0a&title_color=ff014f&text_color=ffffff&border_radius=15" width="40%"/>
+<table>
+<tr>
+<td width="54%" align="center" valign="top">
+
+### ⚡ PROFILE STATS
+
+<img src="https://github-readme-stats.vercel.app/api?username=Masfiqul01&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=050505&title_color=ff014f&text_color=ffffff&icon_color=ff014f&ring_color=ff014f&border_radius=14" width="100%" alt="Masfiqul01 GitHub profile statistics"/>
+
+</td>
+<td width="46%" align="center" valign="top">
+
+### 🧬 TOP LANGUAGES
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masfiqul01&layout=compact&langs_count=8&hide_border=true&bg_color=050505&title_color=ff014f&text_color=ffffff&border_radius=14" width="100%" alt="Masfiqul01 most used languages"/>
+
+</td>
+</tr>
+</table>
+
+### 🔥 CONTRIBUTION STREAK
+
+<img src="https://streak-stats.demolab.com?user=Masfiqul01&theme=dark&hide_border=true&background=050505&stroke=ff014f&ring=ff014f&fire=ff014f&currStreakLabel=ff014f&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff&border_radius=14" width="82%" alt="Masfiqul01 GitHub contribution streak"/>
+
+<br/>
+
+### 🏆 ACHIEVEMENTS
+
+<img src="https://github-profile-trophy.vercel.app/?username=Masfiqul01&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="96%" alt="Masfiqul01 GitHub trophies"/>
+
+<br/>
+
+<sub>Live cards generated from the <b>@Masfiqul01</b> GitHub profile — the contribution timeline follows below.</sub>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Masfiqul01&theme=dark&hide_border=true&background=0a0a0a&stroke=2a000d&ring=ff014f&fire=ff014f&currStreakLabel=ff014f&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff" width="75%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Masfiqul01&bg_color=050505&color=ffffff&line=ff014f&point=ff014f&area=true&area_color=2a000d&hide_border=true&custom_title=MY%20GITHUB%20ACTIVITY" width="96%"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Masfiqul01&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="95%"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:2a000d,100:ff014f&height=3&section=header" width="90%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff014f,50:2a000d,100:050505&height=3&section=header" width="90%" alt=""/>
 
 </div>
 
@@ -461,46 +487,64 @@ GROWTH
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=2200&pause=700&color=FF014F&center=true&vCenter=true&width=850&lines=FROM+IDEA+TO+PRODUCTION;PLAN+%E2%86%92+DESIGN+%E2%86%92+BUILD;TEST+%E2%86%92+OPTIMIZE+%E2%86%92+DEPLOY" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:ff014f,100:050505&height=3&section=header" width="90%" alt=""/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=2200&pause=700&color=FF014F&center=true&vCenter=true&width=850&lines=FROM+IDEA+TO+PRODUCTION;RESEARCH+%E2%86%92+PLAN+%E2%86%92+DESIGN+%E2%86%92+DEVELOP;TEST+%E2%86%92+OPTIMIZE+%E2%86%92+DEPLOY+%E2%86%92+GROW" alt="Development Workflow"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/01-RESEARCH-2A000D?style=for-the-badge&logo=googlescholar&logoColor=FF014F"/>
-<img src="https://img.shields.io/badge/02-PLAN-FF014F?style=for-the-badge&logo=notion&logoColor=white"/>
-<img src="https://img.shields.io/badge/03-DESIGN-2A000D?style=for-the-badge&logo=figma&logoColor=FF014F"/>
-<img src="https://img.shields.io/badge/04-DEVELOP-FF014F?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/05-TEST-2A000D?style=for-the-badge&logo=testinglibrary&logoColor=FF014F"/>
-<img src="https://img.shields.io/badge/06-DEPLOY-FF014F?style=for-the-badge&logo=vercel&logoColor=white"/>
+<table>
+<tr>
+<td width="25%" align="center" valign="top"><img src="https://img.shields.io/badge/01-RESEARCH-0a0a0a?style=for-the-badge&logo=googlescholar&logoColor=ff014f" alt="01 Research"/><br/><br/><b>🔍 Understand</b><br/><sub>Goals, users &amp; requirements</sub></td>
+<td width="25%" align="center" valign="top"><img src="https://img.shields.io/badge/02-PLAN-2a000d?style=for-the-badge&logo=notion&logoColor=ff014f" alt="02 Plan"/><br/><br/><b>🗺️ Define</b><br/><sub>Scope, architecture &amp; roadmap</sub></td>
+<td width="25%" align="center" valign="top"><img src="https://img.shields.io/badge/03-DESIGN-0a0a0a?style=for-the-badge&logo=figma&logoColor=ff014f" alt="03 Design"/><br/><br/><b>🎨 Design</b><br/><sub>UI/UX, layout &amp; prototype</sub></td>
+<td width="25%" align="center" valign="top"><img src="https://img.shields.io/badge/04-DEVELOP-ff014f?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="04 Develop"/><br/><br/><b>💻 Build</b><br/><sub>Clean, scalable code</sub></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><img src="https://img.shields.io/badge/05-TEST-0a0a0a?style=for-the-badge&logo=testinglibrary&logoColor=ff014f" alt="05 Test"/><br/><br/><b>🧪 Verify</b><br/><sub>Functionality &amp; responsiveness</sub></td>
+<td width="25%" align="center" valign="top"><img src="https://img.shields.io/badge/06-OPTIMIZE-2a000d?style=for-the-badge&logo=googlelighthouse&logoColor=ff014f" alt="06 Optimize"/><br/><br/><b>⚡ Refine</b><br/><sub>Performance, SEO &amp; accessibility</sub></td>
+<td width="25%" align="center" valign="top"><img src="https://img.shields.io/badge/07-DEPLOY-ff014f?style=for-the-badge&logo=vercel&logoColor=white" alt="07 Deploy"/><br/><br/><b>🚀 Ship</b><br/><sub>Production release</sub></td>
+<td width="25%" align="center" valign="top"><img src="https://img.shields.io/badge/08-GROW-0a0a0a?style=for-the-badge&logo=googleanalytics&logoColor=ff014f" alt="08 Grow"/><br/><br/><b>📈 Improve</b><br/><sub>Monitor, learn &amp; iterate</sub></td>
+</tr>
+</table>
 
 </div>
 
 ```mermaid
-flowchart TD
-    A["01 · IDEA & RESEARCH"] --> B["02 · PLANNING"]
-    B --> C["03 · UI/UX DESIGN"]
-    C --> D["04 · DEVELOPMENT"]
-    D --> E["05 · TESTING"]
-    E --> F["06 · OPTIMIZATION"]
-    F --> G["07 · DEPLOYMENT"]
-    G --> H["08 · MONITORING & GROWTH"]
-
-    style A fill:#120008,stroke:#ff014f,color:#ffffff
-    style B fill:#2a000d,stroke:#ff014f,color:#ffffff
-    style C fill:#120008,stroke:#ff014f,color:#ffffff
-    style D fill:#2a000d,stroke:#ff014f,color:#ffffff
-    style E fill:#120008,stroke:#ff014f,color:#ffffff
-    style F fill:#2a000d,stroke:#ff014f,color:#ffffff
-    style G fill:#ff014f,stroke:#ff014f,color:#ffffff
-    style H fill:#120008,stroke:#ff014f,color:#ffffff
+flowchart TB
+    subgraph one[DISCOVER AND DESIGN]
+        direction LR
+        A[01 RESEARCH] --> B[02 PLAN] --> C[03 DESIGN]
+    end
+    subgraph two[BUILD AND REFINE]
+        direction LR
+        D[04 DEVELOP] --> E[05 TEST] --> F[06 OPTIMIZE]
+    end
+    subgraph three[SHIP AND GROW]
+        direction LR
+        G[07 DEPLOY] --> H[08 GROW]
+    end
+    C --> D
+    F --> G
+    H -.-> A
+    classDef step fill:#120008,stroke:#ff014f,stroke-width:2px,color:#ffffff
+    classDef highlight fill:#ff014f,stroke:#ff014f,stroke-width:2px,color:#ffffff
+    class A,B,C,E,F,H step
+    class D,G highlight
+    style one fill:#050505,stroke:#ff014f,color:#ffffff
+    style two fill:#050505,stroke:#ff014f,color:#ffffff
+    style three fill:#050505,stroke:#ff014f,color:#ffffff
 ```
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff014f,50:2a000d,100:050505&height=3&section=header" width="90%" alt=""/>
+
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:2a000d,100:ff014f&height=3&section=header" width="90%"/>
-
-**IDEA → DESIGN → CODE → TEST → DEPLOY → GROW**
+**RESEARCH → PLAN → DESIGN → DEVELOP → TEST → OPTIMIZE → DEPLOY → GROW**
 
 </div>
 
